@@ -14,7 +14,7 @@
 
 [Getting Started](#getting-started) · [Configure](#configure) · [Limitations](#limitations) · [Build](#build) · [Support](#support) · [License](#license)
 
-Unofficial snap packaging for [Puter](https://github.com/heyputer/puter), a self-hosted desktop environment in the browser with cloud storage, apps and website hosting.
+Unofficial snap packaging for [Puter](https://github.com/HeyPuter/puter), a self-hosted desktop environment in the browser with cloud storage, apps and website hosting.
 
 </div>
 
@@ -54,7 +54,7 @@ Puter routes by subdomain: the API is served at `api.<domain>`, and hosted sites
 
 Behind a reverse proxy that terminates TLS, keep the `Host` header, set `protocol=https` and `pub-port=443`, and set `trust_proxy` to the number of proxies in `/var/snap/puter/common/config.json`.
 
-Other upstream settings, such as email (SMTP), sign-up rules, OIDC or AI providers, go in `/var/snap/puter/common/config.json` (see upstream's [config.template.jsonc](https://github.com/heyputer/puter/blob/main/config.template.jsonc)). Run `sudo snap restart puter` after editing it. The snap options above take precedence over the same keys in this file.
+Other upstream settings, such as email (SMTP), sign-up rules, OIDC or AI providers, go in `/var/snap/puter/common/config.json` (see upstream's [config.template.jsonc](https://github.com/HeyPuter/puter/blob/main/config.template.jsonc)). Run `sudo snap restart puter` after editing it. The snap options above take precedence over the same keys in this file.
 
 The session and URL signing secrets are generated at install in `/var/snap/puter/common/secrets.json`.
 
@@ -78,7 +78,7 @@ snapcraft pack
 ## Support
 
 - **Installation or snap issues:** [open a packaging issue](https://github.com/sidalit/puter-snap/issues).
-- **Application bugs:** [report them upstream](https://github.com/heyputer/puter/issues).
+- **Application bugs:** [report them upstream](https://github.com/HeyPuter/puter/issues).
 
 ## License
 

@@ -37,10 +37,10 @@ grade: stable
 confinement: strict
 website: https://puter.com
 source-code:
-  - https://github.com/heyputer/puter
+  - https://github.com/HeyPuter/puter
   - https://github.com/sidalit/puter-snap
 issues:
-  - https://github.com/heyputer/puter/issues
+  - https://github.com/HeyPuter/puter/issues
   - https://github.com/sidalit/puter-snap/issues
 contact: https://github.com/sidalit/puter-snap/issues
 
@@ -82,7 +82,7 @@ parts:
   puter:
     after: [node]
     plugin: nil
-    source: https://github.com/heyputer/puter.git
+    source: https://github.com/HeyPuter/puter.git
     source-tag: $SNAPCRAFT_PROJECT_VERSION
     source-depth: 1
     build-packages:
