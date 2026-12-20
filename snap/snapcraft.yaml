@@ -1,6 +1,6 @@
 name: puter
 base: core26
-version: '26.10.1'
+version: '26.11'
 title: Puter
 icon: snap/gui/puter.png
 summary: Self-hosted internet computer, a desktop environment in your browser
