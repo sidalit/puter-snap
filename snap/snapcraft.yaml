@@ -5,21 +5,16 @@ title: Puter
 icon: snap/gui/puter.png
 summary: Self-hosted internet computer, a desktop environment in your browser
 description: |
-  Puter is a self-hosted web desktop: a desktop, file manager, text editor
-  and app store in the browser, with cloud storage for your files, an app
-  and website hosting platform, and the Puter.js API for building apps on
-  top of it.
-
-  This snap runs the self-hosted server with upstream's built-in storage:
-  an SQLite database and local file storage, with no other services to
-  install.
+  Puter is a self-hosted web desktop: a desktop, file manager, text editor and
+  app store in the browser, with cloud storage for your files, an app and
+  website hosting platform, and the Puter.js API for building apps on top of
+  it.
 
   **Getting started**
 
-  The service starts right after installation and listens on
-  127.0.0.1:4100 (this machine only). Open http://puter.localhost:4100
-  and sign in as admin. The generated password is printed in the service
-  log until you change it:
+  The service starts after installation. Open `http://puter.localhost:4100`
+  and sign in as admin. The generated password is printed in the service log
+  until you change it:
 
      sudo snap logs puter -n=all | grep "password for admin"
 
@@ -29,9 +24,14 @@ description: |
      sudo snap set puter domain=puter.example.com
      sudo snap set puter protocol=https pub-port=443
 
-  Puter routes by subdomain (api.<domain>, site.<domain>, app.<domain>),
-  so a domain other than puter.localhost needs wildcard DNS. Other
-  upstream settings go in /var/snap/puter/common/config.json.
+  Puter routes by subdomain (api.<domain>, site.<domain>, app.<domain>), so a
+  domain other than puter.localhost needs wildcard DNS. Other settings go in
+  /var/snap/puter/common/config.json.
+
+  **Access**
+
+  Puter needs no extra connection. It keeps its files in its own storage and
+  cannot read your home directory.
 license: AGPL-3.0-only
 grade: stable
 confinement: strict
